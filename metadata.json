@@ -1,0 +1,7 @@
+{
+  "name": "Smart Factory Management System",
+  "description": "Enterprise-grade manufacturing and warehouse management system optimized for SQL Server 2008. Features QR product tracking, production reporting, and multi-stage data entry for factory operations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
